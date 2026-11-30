@@ -339,11 +339,6 @@ GCF_979086635.1	removed from RefSeq
 GCF_042847795.1	removed from RefSeq
 GCF_042996835.1	removed from RefSeq
 GCF_052399485.1	removed from RefSeq
-GCF_055380265.1	removed from RefSeq
-GCF_055381085.1	removed from RefSeq
-GCF_055381515.1	removed from RefSeq
-GCF_055381915.1	removed from RefSeq
-GCF_055382375.1	removed from RefSeq
 GCF_979243125.1	removed from RefSeq
 GCF_050245095.1	removed from RefSeq
 GCF_050245825.1	removed from RefSeq
@@ -555,3 +550,7 @@ GCF_058093295.1	No 16S rRNA genes
 GCF_058093405.1	No 16S rRNA genes
 GCF_058093475.1	No 16S rRNA genes
 GCF_058119905.1	No 16S rRNA genes
+GCF_059735235.1	removed from RefSeq
+GCF_055305435.1	removed from RefSeq
+GCF_055305445.1	removed from RefSeq
+GCF_060123785.1	no complete 16SA rRNA genes

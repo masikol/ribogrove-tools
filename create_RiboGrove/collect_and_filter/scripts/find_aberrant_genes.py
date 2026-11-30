@@ -582,7 +582,7 @@ if cache_mode:
     cached_asm_accs = cached_asm_accs - hash_diff_asm_accs
     print('So, {}/{} genomes are retained in cache'.format(len(cached_asm_accs), len(asm_accs)))
 
-    print('{} genomes left to_process'.format(len(asm_accs - cached_asm_accs)))
+    print('{} genomes left to process'.format(len(asm_accs - cached_asm_accs)))
     del prev_aberrant_seqIDs, hash_diff_asm_accs
 else:
     cached_aberrant_seqIDs = frozenset()
