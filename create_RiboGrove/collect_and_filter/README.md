@@ -57,6 +57,10 @@ bash collect_and_filter.sh <CONFIG_FILE> [-at]
     or
     scripts/data/test/test_archaea_assembly_summary.txt.gz
 
+-s: assembly_summary.gz file is already downloaded.
+    If you already have the file assembly_summary.gz
+    then the script will not download and thus overwrite it.
+
 -a: RefSeq catalog file is already filtered.
     If you already have file RefSeq-release216_filtered.catalog.gz
     created from file RefSeq-release216.catalog.gz,
@@ -70,7 +74,7 @@ bash collect_and_filter.sh <CONFIG_FILE> [-at]
 
 ### Example:
 
-```
+```bash
 bash collect_and_filter.sh config/bacteria_config.conf -t
 ```
 

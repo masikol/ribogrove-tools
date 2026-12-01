@@ -66,6 +66,10 @@ Here is a list of RiboGrove database releases and corresponding ribogrove-tools 
 
 - RiboGrove database release 30.236 -- ribogrove-tools release `30.236`.
 
+- RiboGrove database release 31.237 -- ribogrove-tools release `31.237`.
+
+- RiboGrove database release 32.238 -- ribogrove-tools release `32.238`.
+
 ## Python version
 
 All Python scripts in this repo are written for Python 3 (version 3.6 or later).

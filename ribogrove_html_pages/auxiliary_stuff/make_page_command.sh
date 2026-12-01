@@ -162,7 +162,7 @@ python3 make_ribogrove_release_page.py \
 
 python3 make_ribogrove_release_page.py \
   --release-num 31.237 \
-  --release-date 2026-11-26 \
+  --release-date 2026-11-30 \
   --final-fasta /mnt/cager-beast/m.2.2/RiboGrove/RiboGrove_releases/31.237/ribogrove_31.237_sequences.fasta.gz \
   --metadata /mnt/cager-beast/m.2.2/RiboGrove/RiboGrove_releases/31.237/metadata_ribogrove_31.237.zip \
   --base-counts /mnt/cager-beast/m.2.2/RiboGrove/RiboGrove_releases/31.237/metadata/gene_seqs_base_counts.tsv \
@@ -174,6 +174,25 @@ python3 make_ribogrove_release_page.py \
   --density /mnt/cager-beast/m.2.2/RiboGrove/RiboGrove_releases/31.237/metadata/16S_density.tsv \
   --outdir /mnt/cager-beast/m.2.2/RiboGrove/RiboGrove_pages/31.237 \
   --seqkit /usr/bin/seqkit \
-  --zenodo-doi '10.5281/zenodo.XXX' \
-  --zenodo-record-id 'XXX'
-  
+  --zenodo-doi '10.5281/zenodo.24677085' \
+  --zenodo-record-id '24677085'
+
+
+python3 make_ribogrove_release_page.py \
+  --release-num 32.238 \
+  --release-date 2026-12-01 \
+  --final-fasta /mnt/cager-beast/m.2.2/RiboGrove/RiboGrove_releases/32.238/ribogrove_32.238_sequences.fasta.gz \
+  --metadata /mnt/cager-beast/m.2.2/RiboGrove/RiboGrove_releases/32.238/metadata_ribogrove_32.238.zip \
+  --base-counts /mnt/cager-beast/m.2.2/RiboGrove/RiboGrove_releases/32.238/metadata/gene_seqs_base_counts.tsv \
+  --taxonomy /mnt/cager-beast/m.2.2/RiboGrove/RiboGrove_releases/32.238/metadata/taxonomy.tsv \
+  --categories /mnt/cager-beast/m.2.2/RiboGrove/RiboGrove_releases/32.238/metadata/categories.tsv \
+  --entropy-summary /mnt/cager-beast/m.2.2/RiboGrove/RiboGrove_releases/32.238/metadata/entropy_summary.tsv \
+  --source-genomes /mnt/cager-beast/m.2.2/RiboGrove/RiboGrove_releases/32.238/metadata/source_RefSeq_genomes.tsv \
+  --primers-cov /mnt/cager-beast/m.2.2/RiboGrove/RiboGrove_releases/32.238/metadata/primer_pair_genomic_coverage.tsv \
+  --density /mnt/cager-beast/m.2.2/RiboGrove/RiboGrove_releases/32.238/metadata/16S_density.tsv \
+  --outdir /mnt/cager-beast/m.2.2/RiboGrove/RiboGrove_pages/32.238 \
+  --seqkit /usr/bin/seqkit \
+  --zenodo-doi '10.5281/zenodo.24714906' \
+  --zenodo-record-id '24714906'
+
+

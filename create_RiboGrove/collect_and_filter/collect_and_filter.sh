@@ -7,6 +7,9 @@ function print_help {
   echo '  but just some genomes from the file' >&2
   echo '  scripts/data/test/test_bacteria_assembly_summary.txt.gz or' >&2
   echo '  scripts/data/test/test_archaea_assembly_summary.txt.gz' >&2
+  echo '-s: assembly_summary.gz file is already downloaded.' >&2
+  echo '  If you already have the file assembly_summary.gz' >&2
+  echo '  then the script will not download and thus overwrite it.' >&2
   echo '-a: RefSeq catalog file is already filtered.' >&2
   echo '  If you already have the file RefSeq-release216_filtered.catalog.gz' >&2
   echo '  created from file RefSeq-release216.catalog.gz,' >&2
@@ -36,15 +39,20 @@ fi
 
 # Parse options
 TEST_MODE=false
+ASM_SUM_ALREADY_DOWNLOADED=false
 REFSEQ_CATALOG_ALREADY_FILTERED=false
 RANKEDLINEAGE_ALREADY_EXTRACTED=false
 
 shift
-while getopts ":tax" opt; do
+while getopts ":tsax" opt; do
   case "${opt}" in
   t)
       TEST_MODE=true
       echo 'INFO: Running in test mode' >&2
+      ;;
+  s)
+      ASM_SUM_ALREADY_DOWNLOADED=true
+      echo 'INFO: Assuming that assembly summary is already downloaded.' >&2
       ;;
   a)
       REFSEQ_CATALOG_ALREADY_FILTERED=true
@@ -228,7 +236,7 @@ fi
 
 # == Download assembly_summary.txt ==
 
-if [[ "${TEST_MODE}" == false ]]; then
+if [[ "${TEST_MODE}" == false && "${ASM_SUM_ALREADY_DOWNLOADED}" == false ]]; then
   wget -O- "${ASS_SUM_LINK}" \
     | gzip > "${ASS_SUM}"
 fi
