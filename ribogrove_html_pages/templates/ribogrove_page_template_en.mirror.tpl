@@ -154,7 +154,7 @@
         This is a TSV file which contains genomic coverage of primer pairs targeting different V-regions of 16S rRNA genes. For example, for <i>Enterobacteriaceae</i>, genomic coverage of a primer pair is the percent of <i>Enterobacteriaceae</i> genomes which contain at least one 16S rRNA gene that can (theoretically) produce a PCR product using the primer pair.
       </li>
       <li>
-        <span class="samp-highl">primer_pair_genomic_coverage.tsv</span><br>
+        <span class="samp-highl">16S_density.tsv</span><br>
         This is a TSV file which contains 16S rRNA density values for each genome. Density is defined as 16S rRNA Gene Copy Number divided by genome size times 1 million base pairs, thus being the number of 16S rRNA genes per 1 megabase.
       </li>
     </ol></small>
